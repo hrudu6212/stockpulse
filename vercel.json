@@ -1,0 +1,23 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/:path*"
+    },
+    {
+      "source": "/((?!api|uploads|favicon\\.svg|assets/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://ovievammylfppwkwthvo.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_Kops2wWjAbc0QEMddEZ9LQ_ziAHvzYS",
+    "SUPABASE_SERVICE_ROLE_KEY": "sb_secret_yWErv9elK0weUd4CpuRFJg_nr4zO28H",
+    "VITE_SUPABASE_URL": "https://ovievammylfppwkwthvo.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "sb_publishable_Kops2wWjAbc0QEMddEZ9LQ_ziAHvzYS",
+    "VITE_GOOGLE_CLIENT_ID": "1065078894672-rmp5kp8vfjns5rn9kp5psfp16g691043.apps.googleusercontent.com",
+    "VITE_GOOGLE_AUTH_PROXY": "https://designarena.ai/auth/google/callback",
+    "FULLSTACK_PROJECT_REF": "ovievammylfppwkwthvo",
+    "FULLSTACK_RESTORE_API_URL": "https://designarena.ai/api/fullstack-restore"
+  }
+}
